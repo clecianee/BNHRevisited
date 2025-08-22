@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="author" content="Cleciane Oliveira Silva">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bear, Ninja, Hunter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h2>Bear, Ninja, Hunter</h2>
+
+    <p class="tagline">Play against the computer</p>
+
+    <div class="rules-wrap">
+      <ul class="rules">
+        <li>The <strong>Bear</strong> beats the <strong>Hunter</strong>.</li>
+        <li>The <strong>Hunter</strong> beats the <strong>Ninja</strong>.</li>
+        <li>And the <strong>Ninja</strong> beats the <strong>Bear</strong>.</li>
+      </ul>
+    </div>
+
+    <p class="choose">Click a button below</p>
+
+    <hr class="divider" />
+
+    <div class="buttons">
+      <button class="choice-btn" data-choice="Bear">Bear</button>
+      <button class="choice-btn" data-choice="Ninja">Ninja</button>
+      <button class="choice-btn" data-choice="Hunter">Hunter</button>
+    </div>
+
+    <hr class="divider" />
+
+    <section id="results" class="results hidden" aria-live="polite"></section>
+
+    <div id="score" class="score hidden">
+      <p>Your Wins: <span id="userWins">0</span></p>
+      <p>Computer Wins: <span id="cpuWins">0</span></p>
+    </div>
+
+    <div class="play-again-wrap hidden" id="againWrap">
+      <button id="playAgain" class="again-btn">Do you want to play again?</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
